@@ -41,7 +41,7 @@
   "license": "MIT",
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.6",
     "@astrojs/ts-plugin": "^1.10.12",
     "astro": "^7.4.2"
   },
